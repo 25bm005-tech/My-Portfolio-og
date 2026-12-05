@@ -6,7 +6,7 @@ Static site (HTML, CSS, JavaScript). No build step needed.
 - index.html
 - css/style.css
 - js/main.js
-- images/ashwini.jpg, images/favicon.svg
+- ashwini.jpg, 
 - Ashwini_Venkatesh_Resume.pdf
 
 ## Run locally
